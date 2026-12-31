@@ -3,7 +3,7 @@
 Nodi connects your own devices directly, with no central server. Run it on each device, pair
 them, and choose what each one may do on the others.
 
-Download the file for your device from [Releases](https://github.com/nodihq/releases/releases).
+Download the file for your device from [Releases](https://github.com/nodihq/nodi-releases/releases).
 
 ## Install
 
