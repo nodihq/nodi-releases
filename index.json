@@ -1,0 +1,35 @@
+{
+  "version": "0.1.1",
+  "packages": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "size": 17513892,
+      "hash": "9b354465517886277524859f1a353251f3a30f08b23996f857982fad897117d7"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "size": 16489685,
+      "hash": "69195ed895ae3fa288a66bec6c3dc5c77808469d210e241dbaba33f9704e5fd6"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "size": 17371386,
+      "hash": "0cdae7af1b1fee48228fb0516b7e67943deb791b5f85880efacb8de55fff05c3"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "size": 15978671,
+      "hash": "15018cfc7d8da0f303e715ad9fe17cc6e73e31ab7212e9655eb520c947fc72cb"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "size": 19038332,
+      "hash": "203251bdc5e9e84d54369fcdfd5cb1a4f018c276a449a085bc9286b1cfb4a969"
+    }
+  ]
+}
