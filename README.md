@@ -39,7 +39,7 @@ nodi invite
 On each other device, run the `nodi join` command that `nodi invite` prints. A pairing code works for
 one device, so run `nodi invite` again for the next one.
 
-Devices need to reach each other on port 20080, UDP and TCP. If one cannot join, allow that port in its
+Devices need to reach each other on port 16270, UDP and TCP. If one cannot join, allow that port in its
 firewall.
 
 Open the control panel with `nodi panel`. Run `nodi help` to see all commands.
