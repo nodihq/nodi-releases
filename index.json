@@ -1,35 +1,35 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "packages": [
     {
       "os": "darwin",
       "arch": "amd64",
-      "size": 17513892,
-      "hash": "9b354465517886277524859f1a353251f3a30f08b23996f857982fad897117d7"
+      "size": 17614772,
+      "hash": "887de2aa2f6fba4994d176624b651248ba5eed6586751de419ee6f3ec92f6c1d"
     },
     {
       "os": "darwin",
       "arch": "arm64",
-      "size": 16489685,
-      "hash": "69195ed895ae3fa288a66bec6c3dc5c77808469d210e241dbaba33f9704e5fd6"
+      "size": 16587712,
+      "hash": "0040f00c8a2954e43be260343c3a80e2860cc23155294220041d3691ea0dd909"
     },
     {
       "os": "linux",
       "arch": "amd64",
-      "size": 17371386,
-      "hash": "0cdae7af1b1fee48228fb0516b7e67943deb791b5f85880efacb8de55fff05c3"
+      "size": 17474306,
+      "hash": "28c070d122c521805ba2568affe7131a71ef1da366721866e644cff9af0275bc"
     },
     {
       "os": "linux",
       "arch": "arm64",
-      "size": 15978671,
-      "hash": "15018cfc7d8da0f303e715ad9fe17cc6e73e31ab7212e9655eb520c947fc72cb"
+      "size": 16074752,
+      "hash": "6bd55e573555a8669d9db019f32bf2b5831f6c8e69bad56a1a033646904a200a"
     },
     {
       "os": "windows",
       "arch": "amd64",
-      "size": 19038332,
-      "hash": "203251bdc5e9e84d54369fcdfd5cb1a4f018c276a449a085bc9286b1cfb4a969"
+      "size": 19138031,
+      "hash": "7accb58a3687e02db6e515da0ca57a31eb59f87cf3744f1ead90eeda0e8b1122"
     }
   ]
 }
