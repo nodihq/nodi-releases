@@ -17,7 +17,7 @@ Nodi starts and opens the control panel. Open a new terminal to use the `nodi` c
 Open a terminal in the download directory. Use the name of the file you downloaded.
 
 ```sh
-unzip nodi-0.1.1-linux-amd64.zip
+unzip nodi-0.1.3-linux-amd64.zip
 mkdir -p "$HOME/.local/bin"
 mv nodi "$HOME/.local/bin/nodi"
 export PATH="$HOME/.local/bin:$PATH"
@@ -48,6 +48,3 @@ Open the control panel with `nodi panel`. Run `nodi help` to see all commands.
 
 When a new version is available, open **Devices** in the control panel and choose **Upgrade Nodi**, or
 run `nodi upgrade`. The other devices follow one at a time.
-
-Version 0.1.0 cannot do this. On each device, run the new installer on Windows. On Linux and macOS,
-unzip the new file, replace the old program and run `nodi start`.
