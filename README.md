@@ -17,7 +17,7 @@ Nodi starts and opens the control panel. Open a new terminal to use the `nodi` c
 Open a terminal in the download directory. Use the name of the file you downloaded.
 
 ```sh
-unzip nodi-0.1.10-linux-amd64.zip
+unzip nodi-0.1.11-linux-amd64.zip
 mkdir -p "$HOME/.local/bin"
 mv nodi "$HOME/.local/bin/nodi"
 export PATH="$HOME/.local/bin:$PATH"
